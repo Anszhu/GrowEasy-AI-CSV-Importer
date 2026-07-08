@@ -1,0 +1,7 @@
+version: "3.9"
+
+# Convenience wrapper so `docker compose up` works from the repository root.
+# The canonical compose definition lives in docker/docker-compose.yml.
+
+include:
+  - docker/docker-compose.yml
